@@ -8,12 +8,15 @@
 </head>
 <body>
   <div class="container">
-    <h1 id="suuntain-0.5-android-käyttöohje">Suuntain 0.5 (Android) –
+    <h1 id="suuntain-0.9-android-käyttöohje">Suuntain 0.9 (Android) –
     Käyttöohje</h1>
     <h2 id="yleistä">Yleistä</h2>
     <p>Suuntain on Android-puhelimen sovellus, joka auttaa liikkumaan
     luonnossa ja löytämään paikkoja helposti. Sovellus puhuu etäisyyden
     ja suunnan valittuun paikkaan tai reitin pisteeseen.</p>
+    <p>Puhelin voi olla taskussa, joten kädet jäävät vapaiksi valkoista
+    keppiä, opaskoiraa tai vaikkapa kävelysauvoja varten. Näyttöä ei
+    tarvitse katsoa.</p>
     <p>Sovellus on suunniteltu erityisesti sokeille ja näkövammaisille,
     mutta siitä on hyötyä kaikille luonnossa liikkujille.</p>
     <p>Android-versio on testivaiheessa. Se toimii samoin kuin iPhonen
@@ -37,7 +40,9 @@
     <h3 id="koti">Koti</h3>
     <ul>
     <li>Näet listan paikoista tai reiteistä. Yläreunan “Paikat” /
-    “Reitit” -valinta vaihtaa listaa.</li>
+    “Reitit” -valinta vaihtaa listaa. Kun olet antanut jollekin paikalle
+    tai reitille tunnisteen, valinnassa on myös “#” (katso kohta
+    “Tunnisteet”).</li>
     <li>Valitse paikka tai reitti, johon haluat suunnistaa, rivin
     kytkimellä. Voit valita useamman paikan yhtä aikaa.</li>
     <li>Sovellus puhuu etäisyyden ja suunnan valittuun kohteeseen.
@@ -45,25 +50,56 @@
     <li>Reittiä kulkiessa näet, monennessako reittipisteessä olet
     (“Reittipiste 2 / 8”). “Edellinen” ja “Seuraava” -napeilla voit
     siirtyä reittipisteestä toiseen.</li>
+    <li>“Koti: Reitit” -otsikkorivillä on “Käänteinen reitti” -kytkin,
+    jolla kuljet reitit toiseen suuntaan.</li>
+    <li>Reittilistassa on “Paluu omia jälkiä pitkin” -painike (katso
+    kohta “Paluu omia jälkiä pitkin”).</li>
+    <li>Jos “Näytä auton sijainti” on päällä, Auto on paikkalistan
+    ensimmäisenä (katso kohta “Paikat”).</li>
     <li>“+”-nappi tallentaa nykyisen sijainnin uudeksi paikaksi. Jos GPS
     ei vielä ole valmis, sovellus pyytää odottamaan hetken.</li>
+    <li>Otsikon oikeassa reunassa on jakopainike (“Lähetä sijaintini”).
+    Se lähettää nykyisen sijaintisi viestinä: koordinaatit, karttalinkin
+    sekä sijainnin tarkkuuden ja kellonajan. Vanhaa sijaintia ei
+    lähetetä: tarvittaessa GPS käynnistyy, ja Suuntain odottaa enintään
+    15 sekuntia 20 metrin tarkkuutta. Jos sitä ei saada, lähetetään
+    tarkin saatu sijainti.</li>
     </ul>
     <h3 id="paikat">Paikat</h3>
     <ul>
     <li>Lista sinun tallentamista paikoista.</li>
-    <li>Kynä-napilla voit nimetä paikan uudelleen ja muuttaa sen
-    koordinaatteja (Leveysaste, Pituusaste). Samasta näkymästä voit
-    jakaa paikan (“Jaa sijainti”).</li>
+    <li>Kynä-napilla voit nimetä paikan uudelleen, muuttaa sen
+    koordinaatteja (Leveysaste, Pituusaste) ja lisätä muistiinpanoja.
+    Samasta näkymästä voit jakaa paikan (“Jaa sijainti”).</li>
+    <li>“Muistiinpanot” (enintään 500 merkkiä): jos “Puhu muistiinpanot”
+    on päällä, Suuntain lukee muistiinpanot, kun valitset paikan.</li>
+    <li>“Hälytys”: kun tulet alle 50 metrin päähän paikasta, kuulet
+    äänimerkin ja “Hälytys: paikan nimi”, enintään kerran viidessä
+    minuutissa. Hälytys toimii, vaikka paikka ei ole valittuna, joten
+    GPS pysyy silloin päällä. Rivillä näkyy hälytyksen kuvake (“Hälytys
+    asetettu”).</li>
     <li>Roskakori-napilla voit poistaa paikan. Valittuna olevaa paikkaa
     ei voi poistaa.</li>
     <li>Paikan rivin napauttaminen näyttää paikan kartalla.</li>
     <li>Uuden paikan nimi täytetään automaattisesti muotoon “Kaupunki,
-    Katu numero” (esim. “Oulu, Kirkkokatu 1”). Jos verkkoyhteyttä ei
-    ole, nimeksi tulee “Uusi paikka”. Automaattisesti tallennettujen
-    paikkojen nimen perään lisätään aikaleima.</li>
-    <li>“Näytä automaattiset paikat” näyttää myös automaattisesti
-    tallennetut paikat. Kun valitset automaattisesti tallennetun paikan,
-    siitä tulee tavallinen paikka.</li>
+    Katu numero” (esim. “Oulu, Kirkkokatu 1”). Jos osoitetta ei löydy
+    (esim. ei verkkoyhteyttä), nimeksi tulee päivä ja kellonaika (esim.
+    “12. marrask. klo 14.30”). Automaattisesti tallennettujen paikkojen
+    nimen perään lisätään sama aika (esim. “Oulu, Kirkkokatu 1, 12.
+    marrask. klo 14.30”).</li>
+    <li>Voit määritellä paikan nimelle puhenimen kauttaviivan avulla,
+    esimerkiksi “Pysäköintipaikka / parkki”.</li>
+    <li>Auto on erikoispaikka, joka on aina Koti- ja Paikat-listan
+    kärjessä. Sen Päivitä-nappi tallentaa nykyisen GPS-sijainnin auton
+    sijainniksi ja osoitteen muistiinpanoihin, ja kuulet “Auton sijainti
+    päivitetty”. Ennen ensimmäistä päivitystä rivillä lukee “Ei
+    asetettu”. Asetukset → Paikat ja reitit → “Näytä auton sijainti”
+    laittaa rivin näkyviin. Jos sinulla on jo paikka nimeltä “Auto”,
+    siitä tulee auton sijainti.</li>
+    <li>“Näytä automaattiset paikat” (Asetukset → Paikat ja reitit)
+    näyttää myös automaattisesti tallennetut paikat. Kun valitset
+    automaattisesti tallennetun paikan, siitä tulee tavallinen
+    paikka.</li>
     <li>Yläkulman valikosta voit viedä kaikki paikat GPX- tai
     KML-tiedostona (“Vie GPX-tiedostona”, “Vie KML-tiedostona”) tai
     poistaa kaikki paikat (“Tyhjennä kaikki”).</li>
@@ -74,29 +110,66 @@
     <li>Valitse reitti rivin kytkimellä.</li>
     <li>“Käänteinen reitti” -kytkin: voit kulkea reitin molempiin
     suuntiin.</li>
-    <li>Reitin valikosta voit nimetä reitin uudelleen (“Nimeä
-    uudelleen”), muokata reittipisteitä kartalla (“Muokkaa
+    <li>Reitin valikosta voit muuttaa reitin nimeä ja tunnisteita
+    (“Muokkaa”), muokata reittipisteitä kartalla (“Muokkaa
     karttanäkymässä”), jakaa reitin (“Jaa reitti”) tai poistaa sen.</li>
-    <li>Yläkulman napeilla voit nauhoittaa uuden reitin (“Nauhoita
-    reitti”) tai tuoda reitin GPX-tiedostosta (“Tuo GPX”).</li>
+    <li>Yläkulman napeilla voit luoda reitin tallennetuista paikoista
+    (“Lisää reitti”), yhdistää reittejä (“Yhdistä reittejä”), nauhoittaa
+    uuden reitin (“Nauhoita reitti”), tuoda reitin GPX-tiedostosta (“Tuo
+    GPX”) tai skannata QR-koodin, joka linkittää GPX-tiedostoon
+    (“Skannaa GPX QR-koodi”).</li>
+    <li>“Paluu omia jälkiä pitkin” -painike luo kulkemastasi jäljestä
+    reitin takaisin lähtöpaikkaan (katso kohta “Paluu omia jälkiä
+    pitkin”).</li>
+    <li>“Ehdotetut reitit” -painike näyttää usein kävelemäsi reitit, kun
+    “Opi reitit” on päällä (katso kohta “Ehdotetut reitit”).</li>
     <li>Nauhoitetun reitin pisteet nimetään muotoon “reitin nimi -
-    numero” (esim. “Luontopolku - 1”).</li>
+    numero” (esim. “Luontopolku - 1”). Kun muutat reitin nimeä,
+    pisteiden nimet muuttuvat mukana. Itse nimeämäsi pisteet säilyttävät
+    nimensä.</li>
     <li>GPX-tiedostosta tuodun reitin ensimmäinen piste on
     “Aloituspaikka”, viimeinen saa reitin nimen ja välissä olevat
     pisteet nimetään “Reittipiste 1”, “Reittipiste 2” ja niin
     edelleen.</li>
+    <li>Reittipisteellä voi olla tyyppi. Saapuessa kuulet tyypin mukaan
+    esimerkiksi “Risteys: …”, “Tarkistuspiste: …” tai “Maamerkki: …”, ja
+    viimeisessä pisteessä “Reitti päättyy”.</li>
+    <li>Jos reitin ensimmäinen ja viimeinen piste ovat alle 15 metrin
+    päässä toisistaan, reitti on lenkki.</li>
     </ul>
     <h3 id="kartta">Kartta</h3>
     <ul>
     <li>Näet sijaintisi (“Minun sijainti”), tallennetut paikat ja
     valitun reitin kartalla.</li>
-    <li>Häntä-asetuksen ollessa päällä kartalla näkyy katkoviivalla
-    viimeaikainen kulkemasi reitti.</li>
+    <li>Kartalla näkyy katkoviivalla viimeksi kulkemasi matka, häntä
+    (oletuksena 10 minuuttia). Häntä piirretään jäljestä, joten se näkyy
+    vain, kun “Tallenna jälki” on päällä. Hännän pituuden voit muuttaa
+    kohdassa Asetukset → Kartta.</li>
+    <li>Valitun paikan ympärillä (vihreä) ja reitin nykyisen
+    reittipisteen ympärillä (sininen) näkyy saapumisalue: ympyrä, jonka
+    sisällä saapuminen ilmoitetaan. Sen koko riippuu sijainnin
+    tarkkuudesta. Harmaa katkoviiva tarkoittaa, että sijainti on liian
+    epätarkka saapumisen ilmoittamiseen.</li>
     <li>Lisää uusi paikka painamalla karttaa pitkään.</li>
-    <li>Kartan tasopainike vaihtaa karttatasoa: Maanmittauslaitoksen
-    maastokartta tai OpenStreetMap.</li>
+    <li>Kartan tasopainike vaihtaa karttatasoa: maastokartta tai
+    OpenStreetMap.</li>
+    <li>Maastokartaksi voit valita kohdassa Asetukset → Kartta
+    Kansalliset kartat, OpenTopoMap-kartan tai Thunderforest Outdoors
+    -kartan (jos se on sovelluksessa käytettävissä). Kansalliset kartat
+    näyttää Suomessa Maanmittauslaitoksen maastokartan, Norjassa Norjan
+    maanmittauslaitoksen (Kartverket) kartan ja muualla
+    OpenTopoMap-kartan.</li>
+    <li>Maanmittauslaitoksen maastokartan päällä voit näyttää
+    kiinteistörajat (punaiset viivat) ja kiinteistötunnukset, kun
+    karttaa on lähennetty.</li>
+    <li>Kartan kulmassa näkyy kartan lähteen tekijätieto.</li>
     <li>“Lataa näkyvä alue” -nappi lataa näkyvän kartta-alueen
-    puhelimeen, jolloin kartta toimii myös ilman verkkoyhteyttä.</li>
+    puhelimeen, jolloin kartta toimii myös ilman verkkoyhteyttä.
+    Thunderforest-karttaa ei voi ladata etukäteen; sen katsotut alueet
+    tallentuvat puhelimeen.</li>
+    <li>Jos verkkoyhteyttä ei ole, Kartta-välilehdellä näkyy ilmoitus
+    “Ei internet-yhteyttä. Onko lentokonetila päällä? Vain aiemmin
+    katsotut kartta-alueet näkyvät.” Ilmoituksen voi sulkea.</li>
     <li>Yläreunan hakukentässä (“Etsi sijainteja ja paikkoja”) voit
     hakea sekä omia tallennettuja paikkoja että oikean maailman kohteita
     (Maanmittauslaitoksen paikannimet ja osoitteet).</li>
@@ -109,20 +182,53 @@
     napauttaa uudelleen.</li>
     </ul>
     <h3 id="asetukset">Asetukset</h3>
+    <p>Asetusten pääsivulla on rivi jokaiselle asetusryhmälle. Rivi avaa
+    sivun, jolla ryhmän asetukset ovat.</p>
     <ul>
-    <li>Valitse sovelluksen kieli (“Kieli”): järjestelmän oletus, suomi
-    tai englanti.</li>
-    <li>Valitse suuntatapa (“Suuntaopastus”): 12h kello, 24h kello tai 8
-    suuntaa.</li>
-    <li>Ota käyttöön “Lisäksi 8 suuntaa”, jos haluat kellonsuunnan
-    lisäksi karkean suuntasanan.</li>
-    <li>Valitse puheprofiilit paikalle ja reitille ja muokkaa profiileja
-    (“Puheprofiilit”).</li>
-    <li>Säädä kartan Häntä-jäljen pituutta ja päivitysväliä.</li>
-    <li>Säädä, kuinka pian GPS pysäytetään, kun puhelin on paikallaan
-    (“Liikkeentunnistuksen aika”).</li>
-    <li>Varmuuskopioi ja palauta paikat, reitit, asetukset ja
-    puheprofiilit (“Varmuuskopio”, “Palauta”).</li>
+    <li><strong>Opastus</strong>: suuntatapa (“Suuntaopastus”: 12h
+    kello, 24h kello tai 8 suuntaa), “Lisäksi 8 suuntaa” (karkea
+    suuntasana kellonsuunnan lisäksi), äänen voimakkuus, sovelluksen
+    kieli (“Kieli”: järjestelmän oletus, suomi tai englanti), puheääni
+    (“Puheääni”: oletus tai jokin puhelimeen asennetuista äänistä, jotka
+    toimivat ilman verkkoa; valittu ääni kuuluu heti esimerkkilauseena),
+    puheen nopeus (“Puheen nopeus” 0,25–0,75, oletus 0,50) ja
+    äänenkorkeus (“Äänenkorkeus” 0,5–2,0, oletus 1,0).</li>
+    <li><strong>Puheilmoitukset</strong>: paikan ja reitin puheprofiilit
+    sekä “Muokkaa profiileja” (katso kohta “Puheprofiilit”),
+    Pysähtyminen: “Puhu suunta pysähtyessä” ja “Sano ”Pysähtynyt” ja
+    ”Liikkeellä”” (katso kohta “Puhe pysähtyessä”).</li>
+    <li><strong>Suunta ja GPS</strong>:
+    <ul>
+    <li>“Käytä kompassia kun hitaampi kuin”: jos liikut tätä hitaammin,
+    Suuntain käyttää puhelimen kompassia, jos kuljet nopeammin, Suuntain
+    käyttää GPS:n kulkusuuntaa. Vaihtoehdot ovat Pois, 0,75, 1, 1,5 ja 2
+    km/h; oletus on 0,75 km/h.</li>
+    <li>“Määritä suunta liikeantureilla” (oletuksena päällä) parantaa
+    suuntatietoa, kun pidät puhelinta taskussa ja kuuntelet puheohjeita
+    kaiuttimesta tai kuulokkeista. Se myös nopeuttaa puhetta pysähtyessä
+    (katso kohta “Puhe pysähtyessä”).</li>
+    <li>Jälki: “Tallenna jälki” (oletuksena päällä) ja “Tyhjennä jälki”
+    (katso kohta “Paluu omia jälkiä pitkin”).</li>
+    <li>Ehdotetut reitit: “Opi reitit” (oletuksena pois) ja “Unohda
+    opitut kävelyt” (katso kohta “Ehdotetut reitit”).</li>
+    <li>“Liikkeentunnistuksen aika”: kuinka kauan puhelin saa olla
+    paikallaan, ennen kuin GPS pysähtyy (oletus 15 min).</li>
+    </ul></li>
+    <li><strong>Kartta</strong>: karttatasot, “Maastokartan lähde”,
+    “Käännä maastokartan värit”, “Kiinteistörajat” ja
+    “Kiinteistötunnukset” (vain Kansallisilla kartoilla) sekä hännän
+    pituus ja päivitysväli.</li>
+    <li><strong>Paikat ja reitit</strong>: “Näytä automaattiset paikat”,
+    “Näytä auton sijainti” ja reitin nauhoituksen yksinkertaistus
+    (“Reitin yksinkertaistaminen” 1–10 m, oletus 6 m: raja-arvo, jolla
+    nauhoitetun reitin talletus alkaa).</li>
+    <li><strong>Sovellus</strong>: “Yksinkertainen kotinäkymä” (katso
+    kohta “Yksinkertainen kotinäkymä”).</li>
+    <li><strong>Varmuuskopiointi</strong> (pääsivulla): “Luo
+    varmuuskopio” ja “Palauta varmuuskopiosta” (katso kohta
+    “Varmuuskopiot”).</li>
+    <li><strong>Tietoja</strong>: “Käyttöohje” (avaa tämän ohjeen) ja
+    sovelluksen versio.</li>
     </ul>
     <hr />
     <h2 id="tärkeimmät-toiminnot">Tärkeimmät toiminnot</h2>
@@ -133,29 +239,42 @@
     etäisyyden ja suunnan valittuun kohteeseen.</li>
     <li><strong>Käänteinen reitti:</strong> Kulje reitti myös toiseen
     suuntaan.</li>
+    <li><strong>Muistiinpanot ja hälytys:</strong> Lisää paikkoihin
+    muistiinpanoja ja ota käyttöön hälytys.</li>
+    <li><strong>Auton sijainti:</strong> Päivitä-napilla tallentuva,
+    aina ajantasainen auton pysäköintipaikka.</li>
     <li><strong>Reitin nauhoitus:</strong> Nauhoita reitti kävellessäsi
     ja lisää siihen omia reittipisteitä.</li>
     <li><strong>GPX-tuonti:</strong> Tuo reitti GPX-tiedostosta tai
     toisesta sovelluksesta.</li>
     <li><strong>Reitin muokkaus:</strong> Siirrä, lisää, poista ja nimeä
-    reittipisteitä kartalla.</li>
+    reittipisteitä kartalla ja anna niille tyyppi.</li>
+    <li><strong>Paluu omia jälkiä pitkin:</strong> Palaa samaa reittiä
+    kuin tulit, vaikka et aloittanut nauhoitusta.</li>
+    <li><strong>Ehdotetut reitit:</strong> Suuntain ehdottaa usein
+    kävelemiäsi reittejä talletettaviksi.</li>
+    <li><strong>Lähetä sijaintini:</strong> Lähetä sijaintisi viestinä
+    yhdellä painalluksella.</li>
+    <li><strong>Puhe pysähtyessä:</strong> Kun pysähdyt tai käännyt
+    paikallasi, kuulet suunnan heti.</li>
     <li><strong>Jakaminen:</strong> Jaa paikka tai reitti muille
     Suuntaimen käyttäjille (myös iPhonen Suuntaimeen).</li>
     <li><strong>Maastokartta ilman verkkoa:</strong> Lataa kartta-alue
     puhelimeen etukäteen.</li>
     <li><strong>Varmuuskopiointi:</strong> Tallenna ja palauta paikat,
-    reitit ja asetukset JSON-tiedostona.</li>
+    reitit ja asetukset JSON-tiedostona. Suuntain tekee varmuuskopion
+    myös automaattisesti kerran päivässä.</li>
     </ul>
     <h2 id="puheprofiilit">Puheprofiilit</h2>
     <p>Suuntain puhuu etäisyyden ja suunnan paikkaan tai
     reittipisteeseen puheprofiilin mukaan. Voit valita puheprofiilin
-    Asetukset Puheprofiilit kohdassa. Paikka ja reitti voivat käyttää
-    eri profiilia (“Paikan profiili”, “Reitin profiili”). Voit myös
-    muokata olemassa olevia profiileja tai luoda uusia (“Muokkaa
-    profiileja”).</p>
+    kohdassa Asetukset → Puheilmoitukset → Puheprofiilit. Paikka ja
+    reitti voivat käyttää eri profiilia (“Paikan profiili”, “Reitin
+    profiili”). Voit myös muokata olemassa olevia profiileja tai luoda
+    uusia (“Muokkaa profiileja”).</p>
     <p>Puheprofiileja on etäisyyteen ja aikaan perustuvia.</p>
-    <p>Esimerkiksi <strong>Oletus</strong> niminen profiili perustuu
-    etäisyyteen eli Suuntain puhuu useammin kuin olet lähempänä
+    <p>Esimerkiksi <strong>Oletus</strong>-niminen profiili perustuu
+    etäisyyteen eli Suuntain puhuu useammin, kun olet lähempänä
     paikkaa.</p>
     <ul>
     <li>Kun olet <strong>hyvin lähellä</strong> eli alle 30 metrin
@@ -170,17 +289,57 @@
     <p>Valmiina on myös <strong>Kävely</strong> ja
     <strong>Pyöräily</strong> -profiilit, joissa etäisyydet on sovitettu
     kulkutavan mukaan.</p>
-    <p>Toinen esimerkki on <strong>Aika 30s</strong> niminen profiili.
+    <p>Toinen esimerkki on <strong>Aika 30s</strong> -niminen profiili.
     Se perustuu aikaan eli Suuntain puhuu koko ajan, tässä tapauksessa
     30 sekunnin välein.</p>
     <p>Etäisyyspohjaisissa profiileissa voit muuttaa metrimääriä ja
     puheen ajoitusta. Esimerkiksi voit muuttaa <strong>hyvin
     lähellä</strong> metrimääräksi 15 metriä ja asettaa puheen
     ajoitukseksi 3 sekuntia.</p>
+    <h3 id="puhe-pysähtyessä">Puhe pysähtyessä</h3>
+    <ul>
+    <li>Kun pysähdyt, Suuntain puhuu suunnan ja etäisyyden heti. Jos
+    “Määritä suunta liikeantureilla” on päällä, Suuntain tunnistaa
+    pysähtymisen askelten loppumisesta, noin kaksi sekuntia nopeammin
+    kuin GPS:stä.</li>
+    <li>Kun käännyt seisoessasi vähintään 30 astetta ja pysyt hetken
+    samassa suunnassa, kuulet uudestaan suunnan ja etäisyyden.</li>
+    <li>Seistessäsi pysähtymisen jälkeen tavalliset puheilmoitukset
+    odottavat. Kun lähdet taas liikkeelle, niiden väli alkaa
+    alusta.</li>
+    <li>Suuntain oppii suunnan liikeantureilla, kun olet kävellyt noin 2
+    sekuntia.</li>
+    </ul>
+    <p>Asetukset ovat kohdassa Asetukset → Puheilmoitukset →
+    Pysähtyminen:</p>
+    <ul>
+    <li>“Puhu suunta pysähtyessä” (oletuksena päällä). Se ei toimi, jos
+    “Käytä kompassia kun hitaampi kuin” on Pois.</li>
+    <li>“Sano ”Pysähtynyt” ja ”Liikkeellä”” (oletuksena pois): kuulet
+    “Pysähtynyt” ennen pysähtymisen jälkeistä suuntaa (esim.
+    “Pysähtynyt. Koti 200 metriä: kello 3”) ja “Liikkeellä”, kun lähdet
+    taas kävelemään.</li>
+    </ul>
     <h2 id="reittien-luominen">Reittien luominen</h2>
+    <p>Luo reitti talletettujen paikkojen pohjalta:</p>
+    <ol type="1">
+    <li>Siirry Reitit-välilehdelle.</li>
+    <li>Aloita reitti “Lisää reitti” (+) -napilla.</li>
+    <li>Valitse reittipisteet listalta napauttamalla paikkoja siinä
+    järjestyksessä, jossa haluat kulkea. Saman paikan voi lisätä
+    useammin kuin kerran (esim. lenkin alku ja loppu).</li>
+    <li>“Valittu reitti” -listassa voit siirtää reittipistettä ylös tai
+    alas tai poistaa sen. “Peru” poistaa viimeksi lisätyn, “Poista
+    kaikki” kaikki.</li>
+    <li>Anna reitille nimi.</li>
+    <li>“Valmis” tallettaa uuden reitin.</li>
+    </ol>
+    <p>Reittipisteet saavat paikan nimen, tarkkuuden ja muistiinpanot.
+    Jos lisäät automaattisesti tallennetun paikan, siitä tulee
+    tavallinen paikka.</p>
     <p>Nauhoita uusi reitti kävellessä:</p>
     <ol type="1">
-    <li>Siirry Reitit välilehdelle.</li>
+    <li>Siirry Reitit-välilehdelle.</li>
     <li>Valitse “Nauhoita reitti”. Näytön alareunaan tulee “Nauhoitus
     käynnissä”.</li>
     <li>Kun lähdet kävelemään, Suuntain nauhoittaa reitin
@@ -190,36 +349,60 @@
     <li>Valitse “Lopeta nauhoitus”.</li>
     <li>“Talleta reitti” karttanäkymässä näet Suuntaimen ehdottamat
     reittipisteet.</li>
-    <li>Muuta “Raja-arvo” asetusta, jos haluat muuttaa reittipisteiden
-    määrää.</li>
+    <li>Muuta “Raja-arvo”-asetusta, jos haluat muuttaa reittipisteiden
+    määrää. Se alkaa asetuksen “Reitin yksinkertaistaminen” arvosta
+    (Asetukset → Paikat ja reitit).</li>
     <li>Anna reitille nimi.</li>
     <li>Valitse “Talleta”.</li>
     </ol>
     <p>“Peru nauhoitus” lopettaa nauhoituksen tallentamatta reittiä.</p>
     <p>Tuo reitti GPX-tiedostosta:</p>
     <ol type="1">
-    <li>Siirry Reitit välilehdelle.</li>
+    <li>Siirry Reitit-välilehdelle.</li>
     <li>Valitse “Tuo GPX” ja valitse GPX-tiedosto laitteeltasi.</li>
     <li>Jos GPX-tiedostossa on vain yksi reitti, se on valmiiksi
     valittuna esikatselussa. Jos tiedostossa on useampia, valitse
     haluamasi reitit napauttamalla niitä kartalla; napautusjärjestys
     määrää reittien järjestyksen.</li>
-    <li>Muuta tarvittaessa “Yksinkertaistuksen raja-arvo” asetusta, jos
+    <li>Muuta tarvittaessa “Yksinkertaistuksen raja-arvo” -asetusta, jos
     haluat muuttaa reittipisteiden määrää.</li>
     <li>Anna reitille nimi.</li>
-    <li>Valitse “Tallenna”.</li>
+    <li>Valitse “Talleta”.</li>
     </ol>
     <p>Voit myös avata <code>.gpx</code>-tiedoston suoraan toisesta
     sovelluksesta (esim. Tiedostot, Gmail) Androidin “Jaa”- tai “Avaa
-    sovelluksella” -valikosta valitsemalla Suuntaimen. Se avaa saman
-    esikatselunäkymän kuin tiedostosta tuonti.</p>
+    sovelluksella” -valikosta valitsemalla Suuntaimen, tai valita
+    Reitit-välilehdeltä “Skannaa GPX QR-koodi” ja skannata QR-koodin,
+    joka linkittää GPX-reittitiedostoon. Molemmat avaavat saman
+    esikatselunäkymän kuin tiedostosta tuonti. QR-koodin skannaus
+    käyttää Googlen koodiskanneria, joka ei tarvitse kameran
+    käyttölupaa. Ensimmäisellä kerralla puhelin voi ladata skannerin
+    muutaman sekunnin ajan.</p>
     <p><strong>Huom!</strong> GPX-esikatselun karttanäkymä, jossa reitit
     valitaan napauttamalla, ei tue TalkBackia. Jos tiedostossa on
     useampi reitti, tarvitset tähän vaiheeseen näkevän avustajan.</p>
-    <p>Uusi reitti löytyy Koti:Reitit näkymästä.</p>
+    <p>Uusi reitti löytyy Koti: Reitit -näkymästä.</p>
+    <p>Yhdistä olemassa olevia reittejä uudeksi reitiksi:</p>
+    <ol type="1">
+    <li>Siirry Reitit-välilehdelle. Sinulla tulee olla vähintään kaksi
+    tallennettua reittiä.</li>
+    <li>Valitse “Yhdistä reittejä”.</li>
+    <li>Lisää reitit “Lisää reitti” -napilla siinä järjestyksessä, jossa
+    haluat kulkea. Kunkin reitin loppu liittyy seuraavan alkuun. Saman
+    reitin voi lisätä useammin (esim. meno ja paluu samaa reittiä).</li>
+    <li>Käännä tarvittaessa yksittäisen reitin suunta sen kytkimellä,
+    tai valitse “Ehdota suuntia”. Kunkin reitin alla näet, kuinka
+    kaukana se alkaa edellisen lopusta. Alle 25 metrin päässä olevat
+    päällekkäiset reittipisteet yhdistetään yhdeksi.</li>
+    <li>Valitse “Esikatselu” ja tarkista tulos kartalta ja
+    reittipisteiden listasta.</li>
+    <li>Anna uudelle reitille nimi (oletuksena reittien nimet, esim.
+    “Lenkki + Kauppa”).</li>
+    <li>Valitse “Talleta”.</li>
+    </ol>
     <p>Muokkaa reittiä kartalla:</p>
     <ol type="1">
-    <li>Siirry Reitit välilehdelle.</li>
+    <li>Siirry Reitit-välilehdelle.</li>
     <li>Valitse reitin valikosta “Muokkaa karttanäkymässä”.</li>
     <li>Valitse moodi:
     <ul>
@@ -230,10 +413,173 @@
     <li><strong>Poista:</strong> napauta reittipistettä sen
     poistamiseksi.</li>
     </ul></li>
-    <li>“Reittipisteet” -listasta voit nimetä reittipisteen
-    uudelleen.</li>
+    <li>“Reittipisteet”-listasta voit avata reittipisteen (“Muokkaa
+    reittipistettä”), nimetä sen uudelleen ja valita sen tyypin.</li>
+    <li>“Tunnista” ehdottaa reittipisteille tyypit reitin muodon
+    perusteella (esim. risteykset).</li>
     <li>Valitse “Valmis”.</li>
     </ol>
+    <h2 id="tunnisteet">Tunnisteet</h2>
+    <p>Voit antaa paikoille ja reiteille tunnisteita, esimerkiksi
+    #suosikit tai #koiralenkit. Koti-välilehti näyttää jokaisen
+    tunnisteen omana listanaan, joten löydät esimerkiksi kodin, kaupan
+    ja koiralenkin selaamatta kaikkia paikkoja.</p>
+    <p>Lisää tunniste:</p>
+    <ol type="1">
+    <li>Avaa paikan muokkaus (Paikat-välilehden kynä-nappi) tai reitin
+    valikosta “Muokkaa”.</li>
+    <li>Valitse Tunnisteet-kohdassa “Lisää tunniste”.</li>
+    <li>Valitse olemassa oleva tunniste tai “Uusi tunniste…” ja kirjoita
+    nimi.</li>
+    <li>Valitse “Talleta”.</li>
+    </ol>
+    <p>Tunnisteen voi poistaa sen vieressä olevalla “Poista tunniste”
+    -painikkeella. Tunniste on olemassa niin kauan kuin se on käytössä
+    jollakin paikalla tai reitillä.</p>
+    <p>Tunnistelista Koti-välilehdellä:</p>
+    <ul>
+    <li>Jos olet määritellyt jollekin paikalle tai reitille tunnisteen,
+    Koti-välilehden valitsimessa on kolmas vaihtoehto “#”
+    (Tunnisteet).</li>
+    <li>Listan otsikko, esimerkiksi “#suosikit”, on valikko, josta
+    valitset tunnisteen. TalkBackilla muut tunnisteet ovat myös otsikon
+    toimintoja.</li>
+    <li>Listassa ovat ensin tunnisteella merkityt paikat ja sitten
+    reitit.</li>
+    </ul>
+    <h2 id="yksinkertainen-kotinäkymä">Yksinkertainen kotinäkymä</h2>
+    <p>Asetus “Yksinkertainen kotinäkymä” (Asetukset → Sovellus) näyttää
+    Koti-välilehdellä vain yhden listan kerrallaan. Se on suunniteltu
+    erityisesti TalkBack-käyttäjille.</p>
+    <ul>
+    <li>Ylimpänä on rivi, jossa ovat “Lisää paikka” (+), listan nimi ja
+    “Lähetä sijaintini”. Paikat/Reitit-valitsinta ei näytetä.</li>
+    <li>Listan nimi on valikko, josta valitset tunnisteen, “Kaikki
+    paikat” tai “Kaikki reitit”. TalkBackilla muut listat ovat myös
+    listan nimen toimintoja, joten voit valita toisen listan avaamatta
+    valikkoa. Valittu lista säilyy seuraavalla kerralla.</li>
+    <li>Kun tunnistelista on näkyvissä, “Lisää paikka” antaa uudelle
+    paikalle saman tunnisteen. Kuulet esimerkiksi “Kauppa lisätty,
+    tunniste suosikit”.</li>
+    <li>Jos valittuna on paikka tai reitti, joka ei kuulu näytettyyn
+    listaan, se näkyy listan alussa, jotta voit poistaa valinnan.</li>
+    </ul>
+    <h2 id="paluu-omia-jälkiä-pitkin">Paluu omia jälkiä pitkin</h2>
+    <p>Suuntain tallentaa kulkemasi matkan, jäljen, aina kun GPS on
+    käytössä. Jälki säilyy, vaikka sovellus suljetaan. Kun haluat palata
+    samaa tietä kuin tulit:</p>
+    <ol type="1">
+    <li>Valitse “Paluu omia jälkiä pitkin” Koti-välilehden
+    Reitit-näkymässä tai Reitit-välilehdellä. Painikkeessa näkyy jäljen
+    pituus. Se on käytettävissä, kun jälkeä on vähintään 50 metriä.</li>
+    <li>Suuntain luo jäljestä reitin “Paluu” takaisin jäljen
+    alkuun.</li>
+    <li>Suuntain aloittaa opastuksen “Paluu”-reitin ensimmäisestä
+    reittipisteestä.</li>
+    </ol>
+    <p>Huomioita:</p>
+    <ul>
+    <li>Uusi paluureitti korvaa edellisen “Paluu”-reitin. Jos haluat
+    säilyttää paluureitin, anna sille uusi nimi.</li>
+    <li>Jos kuljet jäljelläsi edestakaisin tai kierrät lenkin,
+    paluureitti oikaisee sen kohdan.</li>
+    <li>Tallennetut paikat, jotka ovat alle 25 metrin päässä jäljestä,
+    tulevat paluureitin reittipisteiksi, ja jyrkät käännökset merkitään
+    risteyksiksi.</li>
+    <li>Jos olet alle 50 metrin päässä jäljen alusta, kuulet “Jäljen
+    alku on lähellä”.</li>
+    <li>Uusi jälki alkaa, kun olet ollut 4 tuntia liikkumatta.</li>
+    <li>Roskakoripainike “Paluu omia jälkiä pitkin” -painikkeen vieressä
+    tyhjentää jäljen.</li>
+    <li>“Tallenna jälki” (Asetukset → Suunta ja GPS → Jälki, oletuksena
+    päällä) pois päältä lopettaa jäljen tallennuksen ja tyhjentää
+    jäljen. Silloin kartalla ei näy häntää.</li>
+    </ul>
+    <h2 id="ehdotetut-reitit">Ehdotetut reitit</h2>
+    <p>Kun “Opi reitit” on päällä (Asetukset → Suunta ja GPS → Ehdotetut
+    reitit), Suuntain erottelee jäljestä kävelyt ja ehdottaa usein
+    kulkemiasi reittejä talletettaviksi. Asetus on käytettävissä, kun
+    “Tallenna jälki” on päällä.</p>
+    <ol type="1">
+    <li>Valitse Reitit-välilehdeltä “Ehdotetut reitit”.</li>
+    <li>Listassa näkyy jokaisesta kävelystä alku ja loppu (esim. “Koti –
+    Kauppakatu 5”, tai lenkistä “Kierros: Koti”), kävelykerrat, pituus
+    ja viimeisin kävelypäivä.</li>
+    <li>“Talleta reitiksi” kysyy reitin nimen. Valmiina on kävelyn
+    nimi.</li>
+    <li>“Hylkää” poistaa ehdotuksen. Samaa kävelyä ei ehdoteta
+    uudelleen.</li>
+    </ol>
+    <p>Huomioita:</p>
+    <ul>
+    <li>Kävely ehdotetaan reitiksi, kun olet kulkenut sen kahtena eri
+    päivänä tai kolme kertaa samana päivänä Suuntaimen ollessa
+    käynnissä. Samaan suuntaan tai takaisin kuljettu kävely lasketaan
+    samaksi; reitti tallentuu siihen suuntaan, johon olet kulkenut
+    useammin.</li>
+    <li>Kävely päättyy, kun pysähdyt vähintään 5 minuutiksi tai GPS on
+    ollut poissa yli 2 minuuttia. Alle 200 metrin kävelyjä ja nopeampia
+    matkoja (esim. autolla tai pyörällä) ei oteta mukaan.</li>
+    <li>Ehdotuksen alku ja loppu nimetään lähellä olevan tallennetun
+    paikan mukaan, muuten katuosoitteen mukaan.</li>
+    <li>Tallennetut paikat, jotka ovat alle 25 metrin päässä kävelystä,
+    tulevat reitin reittipisteiksi, ja jyrkät käännökset merkitään
+    risteyksiksi.</li>
+    <li>Kävelyä, joka on jo reittinä, ei ehdoteta. “Paluu”-reitti ei
+    estä ehdotusta.</li>
+    <li>Kävelyt säilytetään vain tässä puhelimessa 90 päivää. Ne eivät
+    ole varmuuskopioissa.</li>
+    <li>“Unohda opitut kävelyt” poistaa säilytetyt kävelyt ja hylätyt
+    ehdotukset. “Opi reitit” pois päältä tekee saman.</li>
+    </ul>
+    <h2 id="varmuuskopiot">Varmuuskopiot</h2>
+    <p>Varmuuskopioon tallentuvat kaikki paikat ja reitit sekä asetukset
+    ja puheprofiilit.</p>
+    <p>Luo varmuuskopio:</p>
+    <ol type="1">
+    <li>Valitse Asetukset → “Luo varmuuskopio”.</li>
+    <li>Valitse, mihin tiedosto tallennetaan tai lähetetään (esim.
+    Tiedostot tai Gmail).</li>
+    </ol>
+    <p>Automaattinen varmuuskopio:</p>
+    <ul>
+    <li>Suuntain tekee varmuuskopion itse kerran päivässä, kun avaat
+    sovelluksen, jos paikat, reitit tai asetukset ovat muuttuneet
+    edellisestä automaattisesta varmuuskopiosta.</li>
+    <li>Seitsemän uusinta automaattista varmuuskopiota säilytetään,
+    vanhemmat poistetaan. Itse tekemiäsi varmuuskopioita ei
+    poisteta.</li>
+    <li>Ne löytyvät Tiedostot-sovelluksesta kansiosta Lataukset
+    (Download) → Suuntain. Tiedoston nimi on
+    <code>suuntain_auto_backup_</code> ja sen perässä päivä ja
+    kellonaika. Voit kopioida niitä muualle tai palauttaa niistä.</li>
+    </ul>
+    <p>Palauta varmuuskopiosta:</p>
+    <ol type="1">
+    <li>Valitse Asetukset → “Palauta varmuuskopiosta” ja valitse
+    tiedosto.</li>
+    <li>Suuntain kysyy “Palautetaanko varmuuskopio?”:
+    <ul>
+    <li>“Palauta kaikki”: paikat, reitit, asetukset ja
+    puheprofiilit.</li>
+    <li>“Vain paikat ja reitit”: asetukset ja puheprofiilit pysyvät
+    ennallaan.</li>
+    <li>“Peru”: mitään ei muuteta.</li>
+    </ul></li>
+    <li>Sovellus kertoo tuloksen.</li>
+    </ol>
+    <p><strong>Huom!</strong> Palautusta ei voi perua. Palautus yhdistää
+    varmuuskopion nykyisiin tietoihin: paikat ja reitit, jotka ovat myös
+    varmuuskopiossa, saavat varmuuskopion nimen ja sijainnin, ja
+    varmuuskopion jälkeen poistetut paikat palaavat. Sama kysymys tulee,
+    kun avaat varmuuskopiotiedoston toisesta sovelluksesta (Tiedostot,
+    sähköposti). Tiedosto, jossa ei ole asetuksia (esim. jaettu paikka
+    tai reitti), tuodaan kysymättä.</p>
+    <p>Jos sovelluksen tietokantaa ei voi avata, Suuntain palauttaa
+    uusimman varmuuskopion Download/Suuntain-kansiosta automaattisesti
+    ja kertoo sen päivämäärän: “Tietokanta palautettu varmuuskopiosta.
+    Varmuuskopio on tehty …”. Varmuuskopion jälkeen tehdyt muutokset
+    puuttuvat.</p>
     <hr />
     <h2 id="kellotaulun-mukaiset-suunnat">Kellotaulun mukaiset
     suunnat</h2>
@@ -246,8 +592,9 @@
     <li>Kello 12.30: edessä hieman oikealla</li>
     </ul>
     <p>Jos haluat kellonsuunnan lisäksi karkean suuntasanan, ota
-    Asetuksista käyttöön “Lisäksi 8 suuntaa”. Tällöin kuulutus on
-    esimerkiksi “edessä kello 12” tai “oikealla kello 3”.</p>
+    kohdassa Asetukset → Opastus käyttöön “Lisäksi 8 suuntaa”. Tällöin
+    kuulutus on esimerkiksi “edessä kello 12” tai “oikealla kello
+    3”.</p>
     <p>Suuntaopastus-asetuksesta voit valita myös 24h kellon tai pelkät
     8 suuntaa (edessä, oikealla, takana, vasemmalla ja niiden väliset
     suunnat).</p>
@@ -260,10 +607,29 @@
     <li>Sovellus suurentaa tekstit puhelimen fonttikoon asetuksen
     mukaisesti.</li>
     <li>Opastuksen aikana ilmoituspalkissa näkyy Suuntaimen ilmoitus.
-    Sen “Lopeta”-napilla voit lopettaa opastuksen myös
-    lukitusnäytöltä.</li>
-    <li>GPS:n käyttö pysähtyy automaattisesti, kun puhelin on pitkään
-    paikallaan.</li>
+    Sen “Lopeta”-napilla voit lopettaa opastuksen myös lukitusnäytöltä.
+    Jos hälytyksiä on asetettu, ilmoitus näkyy myös silloin, kun mitään
+    ei ole valittuna (“Hälytyksiä päällä”); “Lopeta” pysäyttää silloin
+    GPS:n, kunnes avaat sovelluksen, mutta hälytykset jäävät
+    asetetuiksi.</li>
+    <li>Kun paikka tai reitti on valittuna ja GPS-signaali katoaa yli 20
+    sekunniksi, kuulet “GPS-signaali kadonnut”, ja kun se palaa,
+    “GPS-signaali palautunut”.</li>
+    <li>Saapumista ei ilmoiteta, jos sijainti on epätarkempi kuin 50
+    metriä, esimerkiksi junassa, jossa sijainti voi tulla tukiasemista.
+    Kuulet silloin “GPS-tarkkuus heikko” (enintään kerran minuutissa).
+    Opastus jatkuu, ja saapuminen ilmoitetaan, kun sijainti
+    tarkentuu.</li>
+    <li>Jos olet valinnut useamman paikan, perille saapumisen jälkeen
+    kuulet heti muiden valittujen paikkojen suunnan ja etäisyyden.</li>
+    <li>GPS:n käyttö pysähtyy automaattisesti, kun puhelin on ollut
+    paikallaan asetuksen “Liikkeentunnistuksen aika” verran (oletus 15
+    min), ja kuulet “Puhelin on paikallaan”. Kun lähdet kävelemään, GPS
+    käynnistyy itsestään, ja kuulet “Puhelin on liikkeessä”, kun opastus
+    jatkuu. Tämä toimii taustalla, kun jokin paikka tai reitti on
+    valittuna tai sijaintilupa on “Salli aina”. Muuten kuulet “GPS
+    keskeytetty. Jatka avaamalla Suuntain.”, ja opastus jatkuu, kun
+    avaat sovelluksen.</li>
     <li>Kun suljet sovelluksen kokonaan (pyyhkäisemällä sen pois
     viimeisimpien sovellusten näkymästä), GPS ja liiketunnistus
     pysähtyvät, eikä sovellus puhu taustalla. Sijainnin seuranta
@@ -271,7 +637,15 @@
     <li>Varmuuskopio-, paikka- ja reittitiedostot voi avata Suuntaimessa
     suoraan sähköpostin liitteestä tai Tiedostot-sovelluksesta.</li>
     <li>Voit jakaa paikkoja ja reittejä muille käyttäjille
-    JSON-tiedostona. Tiedostot toimivat myös iPhonen Suuntaimessa.</li>
+    JSON-tiedostona. Tiedostot toimivat myös iPhonen Suuntaimessa, ja
+    paikkojen muistiinpanot sekä reittipisteiden tyypit säilyvät. Kun
+    avaat toisen jakaman paikan tai reitin, se tuodaan heti omaksesi:
+    uusi paikka ei ole valittuna, eikä siinä ole hälytystä. Jos sinulla
+    on jo sama paikka, se saa jakajan nimen ja sijainnin, mutta
+    valintasi ja hälytyksesi säilyvät. Jaettu auton sijainti tulee
+    tavallisena paikkana eikä korvaa omaasi. Sovellus kertoo tuloksen,
+    esimerkiksi “Reitti ‘Luontopolku’ tuotu”. Paikat, joiden
+    koordinaatit ovat virheelliset, ohitetaan.</li>
     </ul>
     <hr />
     <h2 id="ensimmäinen-käyttökerta">Ensimmäinen käyttökerta</h2>
@@ -303,8 +677,15 @@
     https://github.com/osmdroid/osmdroid/blob/master/LICENSE</li>
     <li>Android Jetpack (AndroidX) -kirjastot, Apache License 2.0:
     https://www.apache.org/licenses/LICENSE-2.0</li>
-    <li>Maastokartta ja paikannimet: © Maanmittauslaitos, CC BY 4.0:
+    <li>Maastokartta, kiinteistörajat ja paikannimet: ©
+    Maanmittauslaitos, CC BY 4.0:
     https://www.maanmittauslaitos.fi/avoindata-lisenssi-cc40</li>
+    <li>Norjan kartta: © Kartverket, CC BY 4.0:
+    https://www.kartverket.no/api-og-data/vilkar-for-bruk</li>
+    <li>OpenTopoMap: © OpenTopoMap, CC-BY-SA:
+    https://opentopomap.org/about</li>
+    <li>Thunderforest Outdoors: © Thunderforest:
+    https://www.thunderforest.com/terms/</li>
     <li>OpenStreetMap: © OpenStreetMap-tekijät, ODbL:
     https://www.openstreetmap.org/copyright</li>
     </ul>
