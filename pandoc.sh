@@ -10,3 +10,5 @@ build Suuntain-Swedish.md         swedish.html      sv "Suuntain 2.0 – Använd
 build Suuntain-French.md          french.html       fr "Suuntain 2.0 – Guide d'utilisation"
 build Suuntain-Finnish-Android.md android.html      fi "Suuntain (Android) – Käyttöohje"
 build PrivacyPolicy.md            privacy.html      en "Suuntain Privacy Policy"
+build raamattu-privacy.md         raamattu-privacy.html
+build raamattu-support.md         raamattu-support.html
